@@ -1,45 +1,21 @@
-Loan Eligibility Prediction
+# Loan Eligibility Prediction
 
-📌 Project Overview
-This project focuses on predicting loan eligibility based on various applicant attributes such as income, credit history, and loan amount. The goal is to build a machine learning model that helps financial institutions assess loan applications efficiently.
+A Jupyter notebook that explores loan approval classification using applicant attributes such as income, loan amount, credit history, and property area.
 
-📂 Dataset
-The dataset contains applicant details such as:
+## Files
 
-Applicant Income,
-Co-applicant Income,
-Loan Amount,
-Loan Term,
-Credit History,
-Property Area,
-Loan Status (Target Variable)
+- [Loan Eligiblity Prediction .ipynb](Loan%20Eligiblity%20Prediction%20.ipynb)
+- train.csv and test.csv — input data
 
-⚙️ Technologies Used
-Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn),
-Jupyter Notebook,
-Machine Learning Algorithms (Logistic Regression, Decision Trees, Random Forest, etc.)
+## Run locally
 
-📊 Key Steps
-Data Cleaning – Handling missing values, outliers, and categorical encoding.
-Exploratory Data Analysis (EDA) – Understanding data distributions and correlations.
-Feature Engineering – Creating meaningful features to improve model performance.
-Model Training & Evaluation – Testing multiple ML algorithms and optimizing the best one.
-Predictions & Insights – Generating loan approval predictions for new applicants.
+    git clone https://github.com/ankitsingh32/Loan-Eligiblity-Prediction.git
+    cd Loan-Eligiblity-Prediction
+    python -m venv .venv
 
-🚀 How to Run
-Clone this repository:
-bash
-Copy code
-git clone https://github.com/ankitsingh32/Loan-Eligiblity-Prediction/blob/main/Loan%20Eligiblity%20Prediction%20.ipynb
+Activate the environment, then install the notebook dependencies:
 
-Install dependencies:
-bash,
-Copy code,
-pip install -r requirements.txt,
-Open Jupyter Notebook and run Loan Eligibility Prediction.ipynb.
+    python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn
+    jupyter notebook "Loan Eligiblity Prediction .ipynb"
 
-📈 Results & Insights
-The model achieves 45% accuracy on the test dataset.
-Credit history and income are key factors affecting loan approval.
-
-
+The previous README reported 45% test accuracy. Re-run the notebook and inspect the split, class balance, and evaluation metrics before using that result in comparisons. The notebook contains the current analysis and model outputs.
